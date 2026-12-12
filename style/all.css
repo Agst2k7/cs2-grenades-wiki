@@ -1,7 +1,9 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
 body {
     background-color: #1e1e2e;
     color: rgb(232, 255, 253);
-    font-family: Arial, sans-serif;
+    font-family: "Press Start 2P", sans-serif;
 }
 
 a {
